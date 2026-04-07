@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Staff photo placeholder">
+  <rect width="800" height="600" fill="#e8dfd8"/>
+  <circle cx="400" cy="230" r="100" fill="#d8c8bc"/>
+  <rect x="250" y="350" width="300" height="150" rx="20" fill="#d8c8bc"/>
+  <text x="400" y="560" text-anchor="middle" font-size="26" fill="#805742" font-family="Arial, sans-serif">Replace staff image</text>
+</svg>
